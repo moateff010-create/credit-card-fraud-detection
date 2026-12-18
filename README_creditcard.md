@@ -48,10 +48,10 @@ Fraud is rare, so a model that predicts "not fraud" for everything would look 99
 
 | Metric (fraud class) | Value |
 |---|---|
-| Precision | _add from your classification report_ |
-| Recall | _add from your classification report_ |
-| F1-score | _add from your classification report_ |
-| PR-AUC | _add from the PR curve legend_ |
+| Precision(fraud) | 0.84 |
+| Recall(fraud) | 0.84 |
+| F1-score(fraud) | 0.84 |
+
 
 ## Getting Started
 
